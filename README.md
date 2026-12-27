@@ -41,3 +41,8 @@ In floating-point arithmetic the formula returns exactly 1.0 from n = 153, altho
 How to run
 
 Python 3 with numpy and matplotlib (conda environment quant). Open 01_birthday_problem.ipynb and run all cells. The random seed is fixed at 1, so the results are reproducible.
+### Convergence
+
+![Average simulation error vs number of trials](convergence.png)
+
+For n = 23, the average absolute error of the simulation shrinks as N⁻¹ᐟ²: the fitted log-log slope is **−0.455**, against **−0.500** predicted by theory (each point averages 20 repeated runs, so some noise is expected). Cutting the error by a factor of 10 therefore requires 100 times more trials.
